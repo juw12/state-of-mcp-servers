@@ -1,11 +1,11 @@
 # Gardu — The State of MCP Servers
 
-> **Breaks the hex before your AI agent falls for it.**
+> **Stops the shots aimed at your AI agent.**
 > A public security scan of the top MCP servers and skills — who ships them, how big they
 > are, and what a static security scan finds **before** your AI agent trusts them.
 
 This is a **Gardu** report. Gardu is the scan engine behind
-[Hexbane](https://juw12.github.io/hexbane/) — a free, dependency-free static scanner for
+[Goalie](https://juw12.github.io/hexbane/) (called Hexbane until v0.4.0) — a free, dependency-free static scanner for
 the AI-agent surface: MCP servers, agent skills, and tool manifests.
 
 ![Desktop (dark)](docs/screenshots/gardu-desktop-dark.png)
@@ -88,7 +88,7 @@ python scan/make_webdata.py    # data/*.json      -> web/data.js (window.MCPDATA
 
 ## What Gardu checks
 
-Hexbane-style rule families, per line, over every text file:
+Goalie-style rule families, per line, over every text file:
 
 | Family | Checks |
 |---|---|
@@ -134,5 +134,5 @@ docs/screenshots/         # light + dark + mobile
 
 ## License
 
-MIT. Gardu is part of the Hexbane scanner family. Not a security audit; a scanner.
+MIT. Gardu is part of the Goalie scanner family. Not a security audit; a scanner.
 **PASS = nothing known found, not "safe".**

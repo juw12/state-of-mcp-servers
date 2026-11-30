@@ -121,7 +121,7 @@
       <div class="methodology-content">
         <p>
           The <strong>7 top MCP servers</strong> (by stars) plus the <strong>Anthropic skills repo</strong> were cloned and run through the Gardu static scanner. 
-          We apply Hexbane rule philosophy across families <strong>HB101–HB701</strong>: hidden content, injection, secrets, execution &amp; exfiltration, MCP config, and tool manifest.
+          We apply Goalie rule philosophy across families <strong>HB101–HB701</strong>: hidden content, injection, secrets, execution &amp; exfiltration, MCP config, and tool manifest.
         </p>
         <p class="methodology-note">
           <strong>Limits:</strong> This is a pattern/structure scanner that reads text — it does not execute code or follow URLs. 
@@ -299,9 +299,9 @@
         </div>
         
         <h3>Reproduce the Scan</h3>
-        <p>Run the scan yourself on any repository:</p>
+        <p>Run the same kind of scan on any folder with Goalie (needs git and Python 3.10+):</p>
         <div class="code-block-wrapper">
-          <code class="code-block" id="scanCommand">npx -y hexbane scan &lt;path&gt;</code>
+          <code class="code-block" id="scanCommand">git clone https://github.com/juw12/hexbane goalie &amp;&amp; cd goalie &amp;&amp; python -m goalie scan &lt;path&gt;</code>
           <button class="copy-btn" id="copyScanCmd" aria-label="Copy command">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
@@ -313,7 +313,7 @@
         <h3>Source</h3>
         <p>
           GitHub API data as of <time id="sourceDate">—</time>. 
-          Scan performed by <a href="https://juw12.github.io/hexbane/" target="_blank" rel="noopener">Gardu/Hexbane</a> static scanner.
+          Scan performed by <a href="https://juw12.github.io/hexbane/" target="_blank" rel="noopener">Gardu/Goalie</a> static scanner.
         </p>
       </div>
     </section>
@@ -324,7 +324,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <span class="brand-name">Gardu · by Juwen</span>
-        <a href="https://juw12.github.io/hexbane/" class="footer-link" target="_blank" rel="noopener">Hexbane</a>
+        <a href="https://juw12.github.io/hexbane/" class="footer-link" target="_blank" rel="noopener">Goalie</a>
         <span class="footer-license">MIT</span>
       </div>
       <div class="footer-meta">

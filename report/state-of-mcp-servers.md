@@ -3,7 +3,7 @@
 **Gardu · security scanner for AI-agent skills & MCP servers** · scanned **2026-11-10**
 
 > *Breaks the hex before your AI agent falls for it.*
-> Gardu is the scan engine behind [Hexbane](https://juw12.github.io/hexbane/) — a static
+> Gardu is the scan engine behind [Goalie](https://juw12.github.io/hexbane/) (called Hexbane until v0.4.0) — a static
 > security scanner for the growing surface of Model Context Protocol (MCP) servers and
 > agent skills. This report is the first public "state" snapshot: what the most popular
 > MCP servers and skills look like under a security lens, before you hand them your agent.
@@ -34,7 +34,7 @@ does. Gardu exists to run *before* you do.
 ## 2. How we scanned (methodology)
 
 We cloned the **7 most-starred cloneable** public MCP servers / skill repos and ran the
-**Gardu static scanner** — the same rule engine as Hexbane — over every source file.
+**Gardu static scanner** — the same rule engine as Goalie — over every source file.
 
 | Repo | Owner | Files scanned | Findings | Real* | High | Verdict |
 |---|---|---:|---:|---:|---:|---|
@@ -50,7 +50,7 @@ We cloned the **7 most-starred cloneable** public MCP servers / skill repos and 
 \* "Real" = findings **not** suppressed as documentation/test/fixture. The full finding
 count (2,446) includes informational hits that live in docs and test scaffolds.
 
-**What Gardu checks** (rule families, Hexbane-style):
+**What Gardu checks** (rule families, Goalie-style):
 - **HB1xx — hidden content:** zero-width / bidi-override / PUA characters, tag-like
   control text, hidden base64 payloads (decoded before judging).
 - **HB2xx — prompt injection:** instruction-override phrases ("ignore all previous
@@ -142,7 +142,7 @@ gap Gardu fills.
    are large and heterogeneous, and none carry a trust signal. This is where injection risk
    concentrates.
 5. **Almost nobody ships a security attestation.** None of the 7 publish "what this server
-   can do and won't do." Gardu/Hexbane scans *before* you load, to close that gap.
+   can do and won't do." Gardu/Goalie scans *before* you load, to close that gap.
 6. **Plain-HTTP and unpinned launches are the quiet defaults.** 197 non-TLS endpoints and
    98 unpinned `npx` across just 7 repos — multiply that across the long tail and the
    supply-chain attack surface is large.
@@ -188,5 +188,5 @@ python gardu_scan.py          # writes scan_results.json with per-file findings 
 The interactive landing page renders this report live from `web/data.js` (all numbers
 above are generated, not hand-typed).
 
-*Gardu — part of the Hexbane scanner family. MIT-licensed. No API keys, no network calls,
+*Gardu — part of the Goalie scanner family. MIT-licensed. No API keys, no network calls,
 no telemetry.*

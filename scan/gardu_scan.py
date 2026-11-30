@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gardu static scanner for public MCP servers + skills.
 
-A compact, dependency-free port of the Hexbane rule philosophy (HB101-HB701),
+A compact, dependency-free port of the Goalie (formerly Hexbane) rule philosophy (HB101-HB701),
 run against cloned top public MCP servers and skills to produce a real
 'state of MCP servers' security scan. Pattern/structure scanner: it reads
 text only, does not execute code or follow URLs. PASS = 'nothing known found',
