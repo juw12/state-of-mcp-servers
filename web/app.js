@@ -41,10 +41,10 @@
       text: '<strong>Skills are now the bigger, faster-growing surface</strong> and the primary instruction-injection vector. The top skills repos have more stars than most servers, and they directly shape agent behavior through prompts and workflows.'
     },
     {
-      text: 'Almost no top server ships a <strong>security attestation</strong>. There\'s no SBOM, no signed release, no vulnerability disclosure policy. Gardu/Hexbane scans before you load — but the ecosystem assumes trust by default.'
+      text: 'Almost no top server ships a <strong>security attestation</strong>. There\'s no SBOM, no signed release, no vulnerability disclosure policy. Gardu/Goalie scans before you load — but the ecosystem assumes trust by default.'
     },
     {
-      text: '<strong>Recommendation:</strong> Pin versions (no floating tags), prefer vendor/official servers over community forks, gate remote HTTP calls through allowlists, and run a scanner like Hexbane in your CI before deploying MCP servers to production.'
+      text: '<strong>Recommendation:</strong> Pin versions (no floating tags), prefer vendor/official servers over community forks, gate remote HTTP calls through allowlists, and run a scanner like Goalie in your CI before deploying MCP servers to production.'
     }
   ];
 
@@ -53,7 +53,7 @@
   // ============================================
   function initTheme() {
     const stored = localStorage.getItem('gardu-theme');
-    // Brief: default to dark (Hexbane is dark-first); respect an explicit saved choice.
+    // Brief: default to dark (Goalie is dark-first); respect an explicit saved choice.
     const theme = stored || 'dark';
 
     document.documentElement.setAttribute('data-theme', theme);

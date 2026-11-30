@@ -64,7 +64,7 @@ payload = {
         "as_of": servers.get("as_of") or "2026-11-10",
         "generated": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
         "brand": "Gardu",
-        "scanner": "Gardu static scanner (Hexbane rule philosophy, HB101-HB701)",
+        "scanner": "Gardu static scanner (Goalie rule philosophy, HB101-HB701)",
         "version": "v1.0",
         "scan_status": scan_block.get("status", "done" if vmap else "pending"),
     },
